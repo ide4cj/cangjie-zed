@@ -13,4 +13,4 @@ languages = ["Cangjie"]
 # script/highlights.py makes languages/cangjie/highlights.scm from this revision's queries
 [grammars.cangjie]
 repository = "https://github.com/ide4cj/tree-sitter-cangjie"
-rev = "60e23b83a7afc61a811ed5db54e7f49c3f1d972a"
+rev = "d276fa8f5883d5a52a35beb99d17082f8eed5f13"
